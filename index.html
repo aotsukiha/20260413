@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>宋欣芸 | 個人履歷</title>
+    <style>
+        :root {
+            --primary-dark: #000000;    /* 純黑 */
+            --accent-blue: #1a2a6c;     /* 深藍 */
+            --text-main: #222;
+            --text-light: #555;
+            --bg-body: #f0f2f5;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: "PingFang TC", "Noto Sans TC", sans-serif; }
+        
+        body { 
+            background-color: var(--bg-body); 
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .resume-wrapper {
+            width: 100%;
+            max-width: 850px;
+            background: white;
+            display: grid;
+            grid-template-columns: 260px 1fr;
+            min-height: 700px;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.2);
+            border-radius: 2px;
+            overflow: hidden;
+        }
+
+        /* --- 左側黑藍色調區 --- */
+        .sidebar {
+            background: linear-gradient(180deg, var(--primary-dark) 0%, var(--accent-blue) 100%);
+            color: white;
+            padding: 50px 30px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .profile-container {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 3px solid rgba(255,255,255,0.15);
+            overflow: hidden;
+            margin-bottom: 30px;
+            background-color: #fff;
+        }
+
+        .profile-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .sidebar h1 {
+            font-size: 1.6rem;
+            letter-spacing: 6px;
+            margin-bottom: 10px;
+            font-weight: 500;
+        }
+
+        .sidebar .id-badge {
+            font-size: 0.8rem;
+            background: rgba(255,255,255,0.1);
+            padding: 4px 12px;
+            border-radius: 20px;
+            letter-spacing: 1px;
+            margin-bottom: 40px;
+            color: #ccc;
+        }
+
+        .sidebar-section {
+            width: 100%;
+            margin-bottom: 30px;
+        }
+
+        .sidebar-section h3 {
+            font-size: 0.9rem;
+            border-bottom: 1px solid rgba(255,255,255,0.2);
+            padding-bottom: 8px;
+            margin-bottom: 15px;
+            color: #fff;
+            letter-spacing: 2px;
+        }
+
+        .info-item {
+            font-size: 0.85rem;
+            margin-bottom: 10px;
+            color: #bdc3c7;
+            line-height: 1.5;
+        }
+
+        /* --- 右側內容區 --- */
+        .main-content {
+            padding: 60px 50px;
+        }
+
+        section { margin-bottom: 45px; }
+
+        .section-title {
+            font-size: 1.3rem;
+            color: var(--primary-dark);
+            display: flex;
+            align-items: center;
+            margin-bottom: 25px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .section-title::after {
+            content: "";
+            flex: 1;
+            height: 2px;
+            background: var(--primary-dark);
+            margin-left: 15px;
+        }
+
+        .content-text {
+            color: var(--text-light);
+            line-height: 1.8;
+            font-size: 0.95rem;
+            text-align: justify;
+        }
+
+        .education-item h4 {
+            color: var(--accent-blue);
+            margin-bottom: 5px;
+            font-size: 1.1rem;
+        }
+
+        .education-item p {
+            font-size: 0.9rem;
+            color: var(--text-light);
+        }
+
+        .skills-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+
+        .skill-group h5 {
+            font-size: 0.9rem;
+            margin-bottom: 12px;
+            color: var(--primary-dark);
+            text-transform: uppercase;
+        }
+
+        .tag-box {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .tag {
+            font-size: 0.75rem;
+            padding: 4px 10px;
+            background: #f8f9fa;
+            border: 1px solid #ddd;
+            color: var(--text-light);
+        }
+
+        .project-item h4 {
+            font-size: 1rem;
+            color: var(--primary-dark);
+            margin-bottom: 10px;
+            border-left: 4px solid var(--accent-blue);
+            padding-left: 10px;
+        }
+
+        footer {
+            margin-top: 40px;
+            font-size: 0.75rem;
+            color: #bbb;
+            text-align: right;
+        }
+
+        @media (max-width: 768px) {
+            .resume-wrapper { grid-template-columns: 1fr; }
+            .sidebar { padding: 40px 20px; }
+            .main-content { padding: 40px 30px; }
+            .skills-container { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="resume-wrapper">
+    <aside class="sidebar">
+        <div class="profile-container">
+            <img src="images/unnamed (1).jpg" alt="宋欣芸照片">
+        </div>
+        <h1>宋欣芸</h1>
+        <div class="id-badge">ID: 114055051</div>
+
+        <div class="sidebar-section">
+            <h3>關於我</h3>
+            <div class="info-item">亞洲大學</div>
+            <div class="info-item">室內設計學系</div>
+        </div>
+
+        <div class="sidebar-section">
+            <h3>語言能力</h3>
+            <div class="info-item">中文 | 母語</div>
+            <div class="info-item">日語 | 基礎能力</div>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <section>
+            <div class="section-title">個人簡介</div>
+            <p class="content-text">
+                性格開朗且富有熱忱的室內設計系學生。熱衷於探索空間與材質的對話，致力於將自然元素與現代美學融入設計方案。具備良好的團隊溝通能力與學習熱忱，並在設計專案中實踐永續發展的理念。
+            </p>
+        </section>
+
+        <section>
+            <div class="section-title">教育背景</div>
+            <div class="education-item">
+                <h4>亞洲大學 (Asia University)</h4>
+                <p>室內設計學系 | 學士學位</p>
+                <p>2025 - 2029 (預計畢業)</p>
+            </div>
+        </section>
+
+        <section>
+            <div class="section-title">核心技能</div>
+            <div class="skills-container">
+                <div class="skill-group">
+                    <h5>專業實力</h5>
+                    <div class="tag-box" id="hard-skills"></div>
+                </div>
+                <div class="skill-group">
+                    <h5>軟實力</h5>
+                    <div class="tag-box" id="soft-skills"></div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="section-title">研究經歷</div>
+            <div class="project-item">
+                <h4>空間光影模擬研究</h4>
+                <p class="content-text">
+                    針對家具形式與自然光影的互動進行深入分析，研究光線在不同材質曲面上的表現，藉此精進對室內氛圍營造與空間感知的掌握能力。
+                </p>
+            </div>
+        </section>
+
+        <footer>
+            &copy; 2026 SONG XIN YUN. Asia University
+        </footer>
+    </main>
+</div>
+
+<script>
+    const hardSkills = ["室內設計概論", "環境材料應用", "手繪技法", "空間構成", "永續設計"];
+    const softSkills = ["團隊協作", "企劃執行", "溝通能力", "簡報演說"];
+
+    function renderTags(list, containerId) {
+        const container = document.getElementById(containerId);
+        list.forEach(item => {
+            const span = document.createElement('span');
+            span.className = 'tag';
+            span.innerText = item;
+            container.appendChild(span);
+        });
+    }
+
+    renderTags(hardSkills, 'hard-skills');
+    renderTags(softSkills, 'soft-skills');
+</script>
+
+</body>
+</html>
